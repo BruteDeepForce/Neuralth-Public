@@ -5,7 +5,7 @@
 <br>
 
 <img src="https://img.shields.io/github/v/release/BruteDeepForce/Neuralth-Public?style=for-the-badge&label=release&color=4cc38a&labelColor=0d1117" alt="Latest release">
-<img src="https://img.shields.io/badge/macOS-Apple_silicon-4cc38a?style=for-the-badge&logo=apple&logoColor=4cc38a&labelColor=0d1117" alt="macOS, Apple silicon">
+<img src="https://img.shields.io/badge/platforms-macOS_·_Windows_·_Linux-4cc38a?style=for-the-badge&labelColor=0d1117" alt="macOS, Windows, Linux">
 <img src="https://img.shields.io/badge/notes-plain_Markdown-4cc38a?style=for-the-badge&logo=markdown&logoColor=4cc38a&labelColor=0d1117" alt="Plain Markdown">
 <img src="https://img.shields.io/badge/sync-your_own_GitHub-4cc38a?style=for-the-badge&logo=git&logoColor=4cc38a&labelColor=0d1117" alt="Sync with your own GitHub">
 
@@ -18,11 +18,11 @@ Your files stay on your disk, links become neurons, and your own GitHub repo kee
 
 <br>
 
-<a href="https://github.com/BruteDeepForce/Neuralth-Public/releases/latest/download/Neuralth-mac-arm64.dmg">
-  <img src="https://img.shields.io/badge/%E2%86%93_Download_for_macOS-4cc38a?style=for-the-badge&logo=apple&logoColor=0d1117&labelColor=4cc38a" height="46" alt="Download for macOS">
-</a>
+<a href="https://github.com/BruteDeepForce/Neuralth-Public/releases/latest/download/Neuralth-mac-arm64.dmg"><img src="https://img.shields.io/badge/macOS-Download-4cc38a?style=for-the-badge&logo=apple&logoColor=0d1117&labelColor=4cc38a&color=0d1117" height="40" alt="Download for macOS"></a>
+<a href="https://github.com/BruteDeepForce/Neuralth-Public/releases/latest/download/Neuralth-windows-x64.exe"><img src="https://img.shields.io/badge/Windows-Download-4cc38a?style=for-the-badge&logo=windows&logoColor=0d1117&labelColor=4cc38a&color=0d1117" height="40" alt="Download for Windows"></a>
+<a href="https://github.com/BruteDeepForce/Neuralth-Public/releases/latest/download/Neuralth-linux-x86_64.AppImage"><img src="https://img.shields.io/badge/Linux-Download-4cc38a?style=for-the-badge&logo=linux&logoColor=0d1117&labelColor=4cc38a&color=0d1117" height="40" alt="Download for Linux"></a>
 
-<sub>Apple silicon · .dmg &nbsp;·&nbsp; Windows and Linux coming soon</sub>
+<sub>macOS (Apple silicon) · Windows (64-bit) · Linux (x64 AppImage)</sub>
 
 <br><br>
 
@@ -97,9 +97,13 @@ Connect your own **private** GitHub repository once. The Source Control panel sh
 
 ## `> install`
 
-1. Download **[Neuralth-mac-arm64.dmg](https://github.com/BruteDeepForce/Neuralth-Public/releases/latest/download/Neuralth-mac-arm64.dmg)**
-2. Open it and drag **Neuralth** into **Applications**
-3. Launch it and choose the folder where your notes live
+| Platform | File | Steps |
+|---|---|---|
+| **macOS** · Apple silicon | [Neuralth-mac-arm64.dmg](https://github.com/BruteDeepForce/Neuralth-Public/releases/latest/download/Neuralth-mac-arm64.dmg) | Open the .dmg, drag **Neuralth** into **Applications** |
+| **Windows** · 64-bit | [Neuralth-windows-x64.exe](https://github.com/BruteDeepForce/Neuralth-Public/releases/latest/download/Neuralth-windows-x64.exe) | Run the installer. If SmartScreen appears: **More info → Run anyway** |
+| **Linux** · x64 | [Neuralth-linux-x86_64.AppImage](https://github.com/BruteDeepForce/Neuralth-Public/releases/latest/download/Neuralth-linux-x86_64.AppImage) | `chmod +x Neuralth-linux-x86_64.AppImage`, then run it |
+
+Then launch Neuralth and choose the folder where your notes live.
 
 <details>
 <summary><b>macOS says it can't verify the developer?</b></summary>
