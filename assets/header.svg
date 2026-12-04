@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Neuralth — your notes, as a living brain">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#4cc38a" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#4cc38a" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#08090a" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="titleFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e9fff3"/>
+      <stop offset="100%" stop-color="#4cc38a"/>
+    </linearGradient>
+
+    <linearGradient id="scan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4cc38a" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#4cc38a" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#4cc38a" stop-opacity="0"/>
+    </linearGradient>
+
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.035"/>
+    </pattern>
+
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <clipPath id="typing">
+      <rect class="typing-mask" x="0" y="0" height="40" width="0"/>
+    </clipPath>
+
+    <clipPath id="frame">
+      <rect width="1200" height="340" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .rain text { font: 600 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #4cc38a; }
+    .drop { animation: fall linear infinite; }
+    @keyframes fall { from { transform: translateY(-360px); } to { transform: translateY(380px); } }
+
+    .link { stroke: #4cc38a; stroke-width: 1.2; fill: none; stroke-dasharray: 260; stroke-dashoffset: 260; animation: draw 6s ease-in-out infinite; }
+    @keyframes draw { 0% { stroke-dashoffset: 260; opacity: 0; } 15% { opacity: .55; } 45% { stroke-dashoffset: 0; } 80% { stroke-dashoffset: 0; opacity: .55; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+
+    .neuron { fill: #eafff4; animation: pulse 3s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes pulse { 0%, 100% { opacity: .35; transform: scale(.8); } 50% { opacity: 1; transform: scale(1.25); } }
+
+    .title { font: 800 96px -apple-system, "Segoe UI", Inter, Helvetica, Arial, sans-serif; letter-spacing: 18px; fill: url(#titleFill); animation: flicker 7s infinite; }
+    @keyframes flicker { 0%, 92%, 100% { opacity: 1; } 93% { opacity: .55; } 94% { opacity: 1; } 96% { opacity: .7; } 97% { opacity: 1; } }
+
+    .prompt { font: 500 22px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #b9f5d6; }
+    .prompt .sign { fill: #4cc38a; }
+    .typing-mask { animation: type 9s steps(42, end) infinite; }
+    @keyframes type { 0% { width: 0; } 45% { width: 556px; } 85% { width: 556px; } 100% { width: 0; } }
+    .cursor-move { animation: follow 9s steps(42, end) infinite; }
+    @keyframes follow { 0% { transform: translateX(0); } 45% { transform: translateX(556px); } 85% { transform: translateX(556px); } 100% { transform: translateX(0); } }
+
+    .cursor { fill: #4cc38a; animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+
+    .scanline { animation: sweep 5s linear infinite; }
+    @keyframes sweep { from { transform: translateY(-120px); } to { transform: translateY(360px); } }
+
+    .tag { font: 600 13px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; letter-spacing: 3px; fill: #4cc38a; opacity: .75; }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="340" fill="#08090a"/>
+    <rect width="1200" height="340" fill="url(#grid)"/>
+    <rect width="1200" height="340" fill="url(#bgGlow)"/>
+
+    <!-- kod yağmuru -->
+    <g class="rain" opacity="0.28">
+      <g class="drop" style="animation-duration:7s;animation-delay:-1s"><text x="40" y="0">1</text><text x="40" y="20">0</text><text x="40" y="40">ア</text><text x="40" y="60">1</text><text x="40" y="80">ネ</text></g>
+      <g class="drop" style="animation-duration:9s;animation-delay:-4s"><text x="110" y="0">ノ</text><text x="110" y="20">0</text><text x="110" y="40">1</text><text x="110" y="60">ン</text></g>
+      <g class="drop" style="animation-duration:6s;animation-delay:-2s"><text x="190" y="0">0</text><text x="190" y="20">#</text><text x="190" y="40">1</text><text x="190" y="60">ロ</text><text x="190" y="80">0</text></g>
+      <g class="drop" style="animation-duration:8s;animation-delay:-6s"><text x="1010" y="0">ニ</text><text x="1010" y="20">1</text><text x="1010" y="40">0</text><text x="1010" y="60">[</text></g>
+      <g class="drop" style="animation-duration:6.5s;animation-delay:-3s"><text x="1080" y="0">1</text><text x="1080" y="20">ユ</text><text x="1080" y="40">0</text><text x="1080" y="60">1</text><text x="1080" y="80">]</text></g>
+      <g class="drop" style="animation-duration:10s;animation-delay:-7s"><text x="1150" y="0">ト</text><text x="1150" y="20">0</text><text x="1150" y="40">1</text></g>
+      <g class="drop" style="animation-duration:11s;animation-delay:-5s"><text x="270" y="0">1</text><text x="270" y="20">0</text><text x="270" y="40">メ</text></g>
+      <g class="drop" style="animation-duration:12s;animation-delay:-8s"><text x="930" y="0">0</text><text x="930" y="20">モ</text><text x="930" y="40">1</text></g>
+    </g>
+
+    <!-- nöron ağı: solda ve sağda birbirine bağlanan noktalar -->
+    <g filter="url(#softGlow)">
+      <path class="link" d="M70 250 L160 200 L235 262 L300 190"/>
+      <path class="link" style="animation-delay:1.5s" d="M160 200 L130 120 L230 95"/>
+      <path class="link" style="animation-delay:3s" d="M1130 90 L1040 140 L965 85 L905 150"/>
+      <path class="link" style="animation-delay:2.2s" d="M1040 140 L1075 230 L980 262"/>
+
+      <circle class="neuron" cx="70" cy="250" r="3.5"/>
+      <circle class="neuron" cx="160" cy="200" r="4.5" style="animation-delay:.4s"/>
+      <circle class="neuron" cx="235" cy="262" r="3" style="animation-delay:.9s"/>
+      <circle class="neuron" cx="300" cy="190" r="3.5" style="animation-delay:1.4s"/>
+      <circle class="neuron" cx="130" cy="120" r="3" style="animation-delay:1.9s"/>
+      <circle class="neuron" cx="230" cy="95" r="4" style="animation-delay:2.3s"/>
+      <circle class="neuron" cx="1130" cy="90" r="3.5" style="animation-delay:.2s"/>
+      <circle class="neuron" cx="1040" cy="140" r="4.5" style="animation-delay:.7s"/>
+      <circle class="neuron" cx="965" cy="85" r="3" style="animation-delay:1.2s"/>
+      <circle class="neuron" cx="905" cy="150" r="3.5" style="animation-delay:1.7s"/>
+      <circle class="neuron" cx="1075" cy="230" r="3" style="animation-delay:2.1s"/>
+      <circle class="neuron" cx="980" cy="262" r="4" style="animation-delay:2.6s"/>
+    </g>
+
+    <!-- başlık -->
+    <text class="tag" x="600" y="72" text-anchor="middle">// SECOND BRAIN · LOCAL-FIRST · MARKDOWN</text>
+    <text class="title" x="609" y="178" text-anchor="middle" filter="url(#glow)">NEURALTH</text>
+
+    <!-- yazılan terminal satırı -->
+    <g transform="translate(322 228)">
+      <g clip-path="url(#typing)">
+        <text class="prompt" x="0" y="28"><tspan class="sign">❯ </tspan>mapping your notes onto a living brain…</text>
+      </g>
+      <g class="cursor-move"><rect class="cursor" x="4" y="10" width="12" height="24"/></g>
+    </g>
+
+    <!-- tarama çizgisi -->
+    <rect class="scanline" x="0" y="0" width="1200" height="120" fill="url(#scan)"/>
+
+    <rect x="0.5" y="0.5" width="1199" height="339" rx="18" fill="none" stroke="#4cc38a" stroke-opacity="0.25"/>
+  </g>
+</svg>
